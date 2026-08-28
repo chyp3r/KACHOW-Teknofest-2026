@@ -7,6 +7,7 @@ import {
   UserRound,
 } from "lucide-react";
 import { useState, type FormEvent } from "react";
+import { Link } from "react-router-dom";
 import { BrandLockup } from "../components/BrandLockup";
 import { Button, IconButton } from "../components/Button";
 import { Input } from "../components/FormControls";
@@ -95,6 +96,7 @@ export function LoginPage({ onSuccess }: { onSuccess: () => void }) {
               <Button type="submit" size="lg" loading={busy} fullWidth>Oturum aç</Button>
             </div>
             <p className="login-security-note"><ShieldCheck /> Bağlantınız ve oturum bilgileriniz güvenli biçimde korunur.</p>
+            <p className="login-alt-action">Hesabınız yok mu? <Link to="/register">Kayıt ol</Link></p>
           </form>
         </Card>
       </section>
